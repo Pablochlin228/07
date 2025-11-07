@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <div class="mainContainer">
+        <form>
+            <div class="containerForInputs">
+                <div class="formGroup">
+                    <label class="labelSetting">Имя</label>
+                    <input type="text" name="firstNameInput" placeholder="Имя" pattern="^[a-zA-Zа-яА-я]{2,10}$" required class="inputSetting">
+                    <p class="error" id="searchError">Такое имя недопустимо</p>
+                </div>
+                <div class="formGroup">
+                    <label class="labelSetting">Фамилия</label>
+                    <input type="text" name="lastNameInput" placeholder="Фамилия" pattern="^[a-zA-Zа-яА-я]{3,12}$" required class="inputSetting">
+                    <p class="error" id="searchError">Такая фамилия недопустима</p>
+                </div>
+                <div class="formGroup">
+                    <label class="labelSetting">Email</label>
+                    <input type="email" name="emailInput" placeholder="yourEmail@gmail.com" pattern="^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$" required class="inputSetting">
+                    <p class="error" id="searchError">Такой email недопустимый</p>
+                </div>
+                <div class="formGroup">
+                    <label class="labelSetting">Номер телефона</label>
+                    <input type="text" name="phoneNumberInput" placeholder="+38 068 795 94 92" pattern="^\+?[1-9]{2} [1-9]{3} [1-9]{3} [1-9]{2} [1-9]{2}$" class="inputSetting">
+                    <p class="error" id="searchError">Такой номер недопустимый</p>
+                </div>
+                <div class="formGroup">
+                    <label class="labelSetting">Домашний адрес</label>
+                    <input type="text" name="adressInput" placeholder="г.Одесса ул.Заболотного.1 " pattern="^г\.[а-яА-я]{4,9} ул\.[а-яА-я]{4,16}$" required class="inputSetting">
+                    <p class="error" id="searchError">Такой адресс недопустимый</p>
+                </div>
+                <div class="formGroup">
+                    <label class="labelSetting">Дата рождения</label>
+                    <input type="text" name="dateOfBirthInput" placeholder="22/04/2008" pattern="^[\d]{2}\\[\d]{2}\\[\d]{4}$" class="inputSetting">
+                    <p class="error" id="searchError">Такая дата недопустима</p>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

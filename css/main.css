@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(240, 233, 225);
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputSetting {
+    width: 150px;
+    margin-top: 8px;
+    border: 0.8px solid black;
+    border-radius: 6px;
+    font-size: 12px;
+    padding: 4px;
+}
+
+.containerForInputs {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    justify-content: space-evenly;
+
+}
+
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.labelSetting {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.error {
+    color: red;
+    display: none;
+}
+
+input:invalid {
+    border: 1px solid red;
+    background-color: rgb(243, 173, 173);
+}
+
+input:valid {
+    border: 1px solid green;
+    background-color: rgb(204, 248, 204);
+}
